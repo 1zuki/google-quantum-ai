@@ -211,6 +211,12 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Competition crawl and downloaded baseline artifacts.
+notes/raw/
+notes/kernels/
+data/
+artifacts/
+
 # PyPI configuration file
 .pypirc
 
